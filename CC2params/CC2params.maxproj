@@ -2,7 +2,7 @@
 	"name" : "CC2params",
 	"version" : 1,
 	"creationdate" : 3731572005,
-	"modificationdate" : 3731578598,
+	"modificationdate" : 3731580950,
 	"viewrect" : [ 25.0, 104.0, 300.0, 500.0 ],
 	"autoorganize" : 1,
 	"hideprojectwindow" : 0,
@@ -19,6 +19,16 @@
 			"parameter-menu.maxpat" : 			{
 				"kind" : "patcher",
 				"local" : 1
+			}
+,
+			"patch-cable.maxpat" : 			{
+				"kind" : "patcher",
+				"local" : 1,
+				"singleton" : 				{
+					"bootpath" : "~/Documents/Max 8/Projects/[Atlas]/CC2params/ccmessages",
+					"projectrelativepath" : "../ccmessages"
+				}
+
 			}
 
 		}
