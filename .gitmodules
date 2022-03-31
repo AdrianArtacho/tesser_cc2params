@@ -1,0 +1,3 @@
+[submodule "ccmessages"]
+	path = ccmessages
+	url = https://AdrianArtacho@bitbucket.org/AdrianArtacho/ccmessages.git
