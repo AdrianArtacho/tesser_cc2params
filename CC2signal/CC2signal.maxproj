@@ -2,8 +2,8 @@
 	"name" : "CC2signal",
 	"version" : 1,
 	"creationdate" : 3731519418,
-	"modificationdate" : 3731558354,
-	"viewrect" : [ 25.0, 104.0, 300.0, 500.0 ],
+	"modificationdate" : 3731570678,
+	"viewrect" : [ -356.0, 59.0, 300.0, 500.0 ],
 	"autoorganize" : 1,
 	"hideprojectwindow" : 0,
 	"showdependencies" : 1,
@@ -20,6 +20,10 @@
 				"kind" : "patcher",
 				"local" : 1
 			}
+
+		}
+,
+		"code" : 		{
 
 		}
 
