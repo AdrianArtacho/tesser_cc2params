@@ -1,16 +1,16 @@
 {
-	"name" : "CC2signal",
+	"name" : "CC2params",
 	"version" : 1,
-	"creationdate" : 3731519418,
-	"modificationdate" : 3731570678,
-	"viewrect" : [ -356.0, 59.0, 300.0, 500.0 ],
+	"creationdate" : 3731572005,
+	"modificationdate" : 3731578598,
+	"viewrect" : [ 25.0, 104.0, 300.0, 500.0 ],
 	"autoorganize" : 1,
 	"hideprojectwindow" : 0,
 	"showdependencies" : 1,
 	"autolocalize" : 0,
 	"contents" : 	{
 		"patchers" : 		{
-			"CC2signal.maxpat" : 			{
+			"CC2params.maxpat" : 			{
 				"kind" : "patcher",
 				"local" : 1,
 				"toplevel" : 1
@@ -20,10 +20,6 @@
 				"kind" : "patcher",
 				"local" : 1
 			}
-
-		}
-,
-		"code" : 		{
 
 		}
 
@@ -38,7 +34,7 @@
 	}
 ,
 	"detailsvisible" : 0,
-	"amxdtype" : 1768515945,
+	"amxdtype" : 1835887981,
 	"readonly" : 0,
 	"devpathtype" : 0,
 	"devpath" : ".",
