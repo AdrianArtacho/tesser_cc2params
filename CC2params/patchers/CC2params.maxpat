@@ -2,42 +2,17 @@
 	"patcher" : 	{
 		"fileversion" : 1,
 		"appversion" : 		{
-			"major" : 8,
-			"minor" : 2,
-			"revision" : 2,
+			"major" : 9,
+			"minor" : 0,
+			"revision" : 5,
 			"architecture" : "x64",
 			"modernui" : 1
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 360.0, 130.0, 1179.0, 784.0 ],
-		"bglocked" : 0,
+		"rect" : [ 227.0, 87.0, 1179.0, 779.0 ],
 		"openinpresentation" : 1,
-		"default_fontsize" : 12.0,
-		"default_fontface" : 0,
-		"default_fontname" : "Arial",
-		"gridonopen" : 1,
 		"gridsize" : [ 15.0, 15.0 ],
-		"gridsnaponopen" : 1,
-		"objectsnaponopen" : 1,
-		"statusbarvisible" : 2,
-		"toolbarvisible" : 1,
-		"lefttoolbarpinned" : 0,
-		"toptoolbarpinned" : 0,
-		"righttoolbarpinned" : 0,
-		"bottomtoolbarpinned" : 0,
-		"toolbars_unpinned_last_save" : 0,
-		"tallnewobj" : 0,
-		"boxanimatetime" : 200,
-		"enablehscroll" : 1,
-		"enablevscroll" : 1,
-		"devicewidth" : 0.0,
-		"description" : "",
-		"digest" : "",
-		"tags" : "",
-		"style" : "",
-		"subpatcher_template" : "",
-		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
 					"bgmode" : 0,
@@ -136,13 +111,13 @@
 , 			{
 				"box" : 				{
 					"id" : "obj-52",
-					"linecount" : 4,
+					"linecount" : 3,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 6.0, 306.0, 163.0, 62.0 ],
-					"text" : "https://bitbucket.org/AdrianArtacho/cc2params/src/master/?search_id=3cec7f24-fe49-4358-a83f-b87dd6f8b21e"
+					"patching_rect" : [ 6.0, 306.0, 139.0, 49.0 ],
+					"text" : "https://github.com/AdrianArtacho/tesser_cc2params"
 				}
 
 			}
@@ -446,6 +421,7 @@
 							"parameter_invisible" : 1,
 							"parameter_longname" : "toggle",
 							"parameter_mmax" : 1.0,
+							"parameter_modmode" : 0,
 							"parameter_shortname" : "toggle",
 							"parameter_type" : 3
 						}
@@ -783,6 +759,7 @@
 						"valueof" : 						{
 							"parameter_linknames" : 1,
 							"parameter_longname" : "Macro_107",
+							"parameter_modmode" : 0,
 							"parameter_shortname" : "Macro8",
 							"parameter_type" : 0,
 							"parameter_unitstyle" : 0
@@ -810,6 +787,7 @@
 						"valueof" : 						{
 							"parameter_linknames" : 1,
 							"parameter_longname" : "Macro_106",
+							"parameter_modmode" : 0,
 							"parameter_shortname" : "Macro7",
 							"parameter_type" : 0,
 							"parameter_unitstyle" : 0
@@ -837,6 +815,7 @@
 						"valueof" : 						{
 							"parameter_linknames" : 1,
 							"parameter_longname" : "Macro_105",
+							"parameter_modmode" : 0,
 							"parameter_shortname" : "Macro6",
 							"parameter_type" : 0,
 							"parameter_unitstyle" : 0
@@ -864,6 +843,7 @@
 						"valueof" : 						{
 							"parameter_linknames" : 1,
 							"parameter_longname" : "Macro_104",
+							"parameter_modmode" : 0,
 							"parameter_shortname" : "Macro5",
 							"parameter_type" : 0,
 							"parameter_unitstyle" : 0
@@ -891,6 +871,7 @@
 						"valueof" : 						{
 							"parameter_linknames" : 1,
 							"parameter_longname" : "Macro_25",
+							"parameter_modmode" : 0,
 							"parameter_shortname" : "Macro4",
 							"parameter_type" : 0,
 							"parameter_unitstyle" : 0
@@ -918,6 +899,7 @@
 						"valueof" : 						{
 							"parameter_linknames" : 1,
 							"parameter_longname" : "Macro_24",
+							"parameter_modmode" : 0,
 							"parameter_shortname" : "Macro3",
 							"parameter_type" : 0,
 							"parameter_unitstyle" : 0
@@ -945,6 +927,7 @@
 						"valueof" : 						{
 							"parameter_linknames" : 1,
 							"parameter_longname" : "Macro_23",
+							"parameter_modmode" : 0,
 							"parameter_shortname" : "Macro2",
 							"parameter_type" : 0,
 							"parameter_unitstyle" : 0
@@ -972,6 +955,7 @@
 						"valueof" : 						{
 							"parameter_linknames" : 1,
 							"parameter_longname" : "Macro_22",
+							"parameter_modmode" : 0,
 							"parameter_shortname" : "Macro1",
 							"parameter_type" : 0,
 							"parameter_unitstyle" : 0
@@ -1387,6 +1371,7 @@
 
 			}
  ],
+		"originid" : "pat-422",
 		"parameters" : 		{
 			"obj-1" : [ "Macro_22", "Macro1", 0 ],
 			"obj-12::obj-12" : [ "CC_selector[16]", "CC_selector", 0 ],
@@ -1919,7 +1904,7 @@
 ,
 		"dependency_cache" : [ 			{
 				"name" : "parameter-menu.maxpat",
-				"bootpath" : "~/Documents/Max 8/Projects/[Atlas]/CC2params/CC2params/patchers",
+				"bootpath" : "~/Documents/PROJECTS/MAXMSP/TesserAkt3/tesser_cc2params/CC2params/patchers",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
